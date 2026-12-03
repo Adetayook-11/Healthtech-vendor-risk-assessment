@@ -1,0 +1,17 @@
+Two years ago, after an injury, I saw firsthand how fragmented healthcare coordination can make recovery harder. The care was good. What stayed with me was everything around it: physical therapy, MRI records and the coordination needed to keep it all moving.
+
+It made me ask the question I ask on every project: who owns this risk, and why wasn't it caught earlier?
+
+At NYCHA, I managed eight vendors against contract SLAs, and I learned that when a vendor slips, people feel it first. Healthcare is no different. One telehealth visit can depend on a video platform, an EHR and a messaging app, each run by a different vendor. At Medly, a health tech pharmacy startup, I saw how much patients rely on those systems.
+
+So I put my PMP and Security+ to work on a personal project: a vendor security risk assessment for a simulated telehealth company. I scored three real vendors (Doxy.me, athenahealth and Spruce Health) against 20 questions built on NIST CSF 2.0 and the HIPAA Security Rule. I ran it as a Jira sprint and used Claude to speed up the evidence review, checking every score myself.
+
+What stood out: • In 2024, vendors filed 16% of healthcare breach reports but accounted for 66% of breached patient records. • Even the strongest vendor's latest public SOC 2 audit ended in early 2024. • Only one of the three published a breach notification deadline.
+
+I recommended Doxy.me, with seven security terms in its contract to close those gaps.
+
+Full project on GitHub: https://github.com/Adetayook-11/Healthtech-vendor-risk-assessment
+
+I'm looking for project management, IT project management and technical project management roles in health tech. If your team is hiring, I'd welcome an introduction or a 20-minute conversation.
+
+#HealthTech #ProjectManagement #ThirdPartyRisk #AI
